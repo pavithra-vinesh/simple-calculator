@@ -1,0 +1,99 @@
+/* Color Palette */
+:root {
+    --bg-color: #a9a7e1;
+    --calc-bg: #1e293b;
+    --text-color: #f8fafc;
+    --accent: #3b82f6; /* Blue for equals/operators */
+    --btn-gray: #334155;
+    --btn-hover:#475569;
+    --danger: #ef0909; /* Delete button */
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Inter', system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator {
+    background-color: var(--calc-bg);
+    width: 350px;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    text-align: right;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    outline: none;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 65px;
+    border: none;
+    border-radius: 16px;
+    background-color: var(--btn-gray);
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.operator {
+    background-color: var(--accent);
+}
+
+.operator:hover {
+    background-color: #2563eb;
+}
+
+.clear {
+    background-color: #64748b;
+}
+
+.delete {
+    color: var(--danger);
+    font-size: 0.9rem;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+    }
+    .btn {
+        height: 55px;
+    }
+}
